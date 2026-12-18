@@ -1,0 +1,32 @@
+{
+  "baselines": [
+    "B0_null",
+    "B1_single_agent",
+    "B2_fixed_workflow",
+    "B3_unstructured_swarm",
+    "B4_agialpha_no_rsi",
+    "B5_rsi_no_archive",
+    "B6_rsi_forge_archive_reuse"
+  ],
+  "container_digest": "github-actions-ubuntu-latest-python-stdlib",
+  "dependency_pins": "python-stdlib-only",
+  "proof_bundle_id": "rsi-forge-002-proofbundle",
+  "replay_result": "pass",
+  "seeds": [
+    37
+  ],
+  "state_hashes": [
+    "977d19e2c45e068ed3abc2cf026160deec50450490b4a4657f0dce48eca1c389",
+    "19388cd9babed2b72be33410a67b5220e255440304533ab17c6180bce46c0e5a",
+    "df01345bbcc871d716d92e62551ba89671414f4f9edf62f5f063ed576eace4f9",
+    "5a9924612beeff63e35f2d4881189fa0af66c7a2236c4ece5e099a7e4ff927ec",
+    "b485ba74e6a1ff27caec899d3cfb97186341f5040a3d3b6f9eab0ad2938bc8f3"
+  ],
+  "validator_attestations": [
+    {
+      "timestamp": "2026-12-18T12:38:55Z",
+      "validator": "deterministic-ci-validator",
+      "verdict": "pass"
+    }
+  ]
+}
