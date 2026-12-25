@@ -1,0 +1,15 @@
+{
+  "actual_root_sha256": "1b8b55413d4afd9b84c42284ad785e74c71797afb2c3d56da0bc230800b98aba",
+  "claim_boundary": "Internal CI replay is not the same as independent reviewer replication. This artifact does not claim achieved AGI, ASI, empirical SOTA, safe autonomy, standard-setting control, guaranteed economic return, or civilization-scale capability. It records a bounded Evidence Docket. Stronger claims require independent replay, full baselines, cost/safety ledger review, delayed outcomes, and independent audit.",
+  "expected_root_sha256": "a0a7941cea7c323d87a00925543abd8b4872d63a067519be3ab17617470f796e",
+  "generated_at_epoch": 1798207141,
+  "independent": false,
+  "mismatches": [
+    {
+      "error": "json mismatch",
+      "file": "00_manifest.json"
+    }
+  ],
+  "schema": "agialpha.replay_report.v1",
+  "status": "fail"
+}
